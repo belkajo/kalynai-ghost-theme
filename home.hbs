@@ -7,28 +7,20 @@
                 <div class="kalyn-hero-copy">
                     <h1>{{title}}</h1>
                     {{#if custom_excerpt}}<p class="kalyn-intro">{{custom_excerpt}}</p>{{/if}}
-                    <a class="kalyn-contact-link" href="{{@site.url}}/contact/">Get in touch</a>
+                    {{#if @custom.homepage_call_to_action_text}}
+                        {{#if @custom.homepage_call_to_action_url}}
+                            <a class="kalyn-contact-link" href="{{@custom.homepage_call_to_action_url}}">{{@custom.homepage_call_to_action_text}}</a>
+                        {{/if}}
+                    {{/if}}
                 </div>
                 {{> "components/connections"}}
             </section>
-            <div class="kalyn-home-content kalyn-wrap gh-content">
-                {{content}}
-            </div>
+            <div class="kalyn-home-content kalyn-wrap gh-content">{{content}}</div>
         {{else}}
             <section class="kalyn-hero kalyn-wrap">
-                <div class="kalyn-hero-copy">
-                    <h1>AI solutions, built around your business.</h1>
-                    <p class="kalyn-intro">Thoughtful, custom AI tools for the way you work.</p>
-                    <a class="kalyn-contact-link" href="{{@site.url}}/contact/">Get in touch</a>
-                </div>
+                <div class="kalyn-hero-copy"><h1>{{@site.title}}</h1></div>
                 {{> "components/connections"}}
             </section>
-            <div class="kalyn-home-content kalyn-wrap gh-content">
-                <h2>What I do</h2>
-                <p>I create tailored AI solutions that fit your business, your customers, and your goals.<br>With hands-on experience in ecommerce, I build practical, effective AI tools that support real business needs.</p>
-                <h2>Kalyn Shopping Assistant</h2>
-                <p>A shopping assistant for online stores.</p>
-            </div>
         {{/foreach}}
     {{/get}}
 </main>

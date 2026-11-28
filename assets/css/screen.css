@@ -3472,6 +3472,13 @@ body { background: #fff; color: #202124; }
 .kalyn-home-content p { margin: 0; }
 .kalyn-home-content p + p { margin-top: 1em; }
 .kalyn-home-content a { color: var(--kalyn-copper); text-decoration: underline; }
+.kalyn-page .gh-article { --content-width: 900px; --container-width: 1200px; }
+.kalyn-page .gh-article-header { margin-block: 70px 44px; }
+.kalyn-page .gh-article-title { font-size: clamp(4rem, 4.1vw, 6.4rem); line-height: 1.1; letter-spacing: -0.035em; font-weight: 650; }
+.kalyn-page .gh-article-excerpt { font-size: clamp(2rem, 2vw, 3rem); line-height: 1.4; }
+.kalyn-page .gh-content { --content-font-size: clamp(1.8rem, 1.7vw, 2.4rem); line-height: 1.5; padding-bottom: 72px; }
+.kalyn-page .gh-content h2 { font-size: clamp(2.8rem, 2.6vw, 3.8rem); letter-spacing: -0.025em; }
+.kalyn-page .gh-content a { color: var(--kalyn-copper); text-decoration: underline; text-underline-offset: 3px; }
 .kalyn-footer { background: #f0efed; }
 .kalyn-footer-inner { display: flex; justify-content: space-between; gap: 24px; padding-block: 22px; font-size: 1.6rem; }
 .kalyn-footer a { color: #202124; text-decoration: underline; text-decoration-color: var(--kalyn-copper); text-underline-offset: 6px; }
@@ -3485,5 +3492,7 @@ a:focus-visible { outline: 2px solid var(--kalyn-copper); outline-offset: 4px; }
     .kalyn-connections { width: min(75%, 300px); justify-self: center; }
     .kalyn-home-content { padding-block: 40px 56px; }
     .kalyn-home-content h2:not(:first-child) { margin-top: 42px; }
+    .kalyn-page .gh-article-header { margin-block: 52px 32px; }
+    .kalyn-page .gh-content { padding-bottom: 56px; }
     .kalyn-footer-inner { flex-wrap: wrap; font-size: 1.4rem; }
 }
