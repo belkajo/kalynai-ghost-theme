@@ -1,7 +1,7 @@
 /* Mobile menu burger toggle */
 (function () {
     const navigation = document.querySelector('.gh-navigation');
-    const burger = navigation.querySelector('.gh-burger');
+    const burger = navigation?.querySelector('.gh-burger');
     if (!burger) return;
 
     const mobile = window.matchMedia('(max-width: 767px)');

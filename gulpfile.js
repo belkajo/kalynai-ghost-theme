@@ -79,6 +79,7 @@ function zipper(done) {
             '**',
             '!node_modules', '!node_modules/**',
             '!dist', '!dist/**',
+            '!design-concept', '!design-concept/**',
             '!pnpm-debug.log',
             '!pnpm-lock.yaml',
             // Keep pnpm-workspace.yaml so standalone installs inherit

@@ -2,7 +2,7 @@ function dropdown() {
     const mediaQuery = window.matchMedia('(max-width: 767px)');
 
     const head = document.querySelector('.gh-navigation');
-    const menu = head.querySelector('.gh-navigation-menu');
+    const menu = head?.querySelector('.gh-navigation-menu');
     const nav = menu?.querySelector('.nav');
     if (!nav) return;
 

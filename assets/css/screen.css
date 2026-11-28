@@ -3448,3 +3448,42 @@ body[class^="gh-font-heading"]:not(.gh-font-heading-fira-sans):not(.gh-font-head
 .gh-button-share:hover {
     border-color: rgba(0, 0, 0, 0.5);
 }
+
+/* Kalyn AI */
+:root { --kalyn-copper: #a74f1d; }
+body { background: #fff; color: #202124; }
+.kalyn-wrap { width: min(100% - 64px, 1376px); margin-inline: auto; }
+.kalyn-header-inner { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.kalyn-brand { position: relative; display: inline-block; color: #202124; font-size: 3.6rem; font-weight: 650; line-height: 1.1; letter-spacing: -0.035em; }
+.kalyn-brand::after { content: ""; display: block; width: 74px; max-width: 100%; height: 3px; margin-top: 8px; background: var(--kalyn-copper); }
+.kalyn-brand img { max-height: 48px; width: auto; }
+.kalyn-nav .nav { display: flex; flex-wrap: wrap; gap: 16px 48px; margin: 0; padding: 0; list-style: none; font-size: 2.2rem; font-weight: 500; }
+.kalyn-nav a { color: #202124; }
+.kalyn-nav .nav-current a { color: var(--kalyn-copper); }
+.kalyn-home { flex: 1; }
+.kalyn-hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); align-items: center; gap: 50px; padding-block: 70px 85px; border-bottom: 2px solid #c8c8c6; }
+.kalyn-hero h1 { max-width: 780px; font-size: clamp(4rem, 4.1vw, 6.4rem); line-height: 1.1; letter-spacing: -0.035em; font-weight: 650; }
+.kalyn-intro { margin-top: 30px; font-size: clamp(2rem, 2vw, 3rem); line-height: 1.4; }
+.kalyn-contact-link { display: inline-block; margin-top: 30px; color: var(--kalyn-copper); font-size: 2.6rem; text-decoration: underline; text-underline-offset: 6px; }
+.kalyn-connections { width: 100%; max-width: 400px; justify-self: end; overflow: visible; }
+.kalyn-home-content { padding-block: 48px 72px; font-size: clamp(1.8rem, 1.7vw, 2.4rem); line-height: 1.5; }
+.kalyn-home-content h2 { margin: 0 0 14px; font-size: clamp(2.8rem, 2.6vw, 3.8rem); line-height: 1.2; letter-spacing: -0.025em; }
+.kalyn-home-content h2:not(:first-child) { margin-top: 60px; }
+.kalyn-home-content p { margin: 0; }
+.kalyn-home-content p + p { margin-top: 1em; }
+.kalyn-home-content a { color: var(--kalyn-copper); text-decoration: underline; }
+.kalyn-footer { background: #f0efed; }
+.kalyn-footer-inner { display: flex; justify-content: space-between; gap: 24px; padding-block: 22px; font-size: 1.6rem; }
+.kalyn-footer a { color: #202124; text-decoration: underline; text-decoration-color: var(--kalyn-copper); text-underline-offset: 6px; }
+a:focus-visible { outline: 2px solid var(--kalyn-copper); outline-offset: 4px; }
+@media (max-width: 700px) {
+    .kalyn-wrap { width: min(100% - 40px, 1376px); }
+    .kalyn-header-inner { min-height: 86px; align-items: flex-start; padding-block: 22px; }
+    .kalyn-brand { font-size: 2.8rem; }
+    .kalyn-nav .nav { gap: 8px 20px; font-size: 1.7rem; justify-content: flex-end; }
+    .kalyn-hero { grid-template-columns: 1fr; gap: 40px; padding-block: 52px 48px; }
+    .kalyn-connections { width: min(75%, 300px); justify-self: center; }
+    .kalyn-home-content { padding-block: 40px 56px; }
+    .kalyn-home-content h2:not(:first-child) { margin-top: 42px; }
+    .kalyn-footer-inner { flex-wrap: wrap; font-size: 1.4rem; }
+}
